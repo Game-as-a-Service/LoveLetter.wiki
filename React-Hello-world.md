@@ -10,6 +10,6 @@
 
 `$ cd typescript-react-sandbox`
 
-<img width="780" alt="image" src="https://user-images.githubusercontent.com/87051595/210306839-103fcea2-45ca-48dc-add9-0765ffe3e15f.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/87051595/210306839-103fcea2-45ca-48dc-add9-0765ffe3e15f.png">
 
 比起原本的 react project 多了一個`tsconfig.json`檔，以及`.js`檔變成`.tsx`檔，除此之外沒有太大的區別
