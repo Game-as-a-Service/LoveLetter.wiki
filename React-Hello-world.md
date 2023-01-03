@@ -13,3 +13,7 @@
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/87051595/210306839-103fcea2-45ca-48dc-add9-0765ffe3e15f.png">
 
 比起原本的 react project 多了一個`tsconfig.json`檔，以及`.js`檔變成`.tsx`檔，除此之外沒有太大的區別
+
+<img width="678" alt="image" src="https://user-images.githubusercontent.com/87051595/210308021-e88379db-45da-4e77-b121-3d6bfeea477b.png">
+
+在 terminal 中，輸入指令`npm start`即可啟動專案
