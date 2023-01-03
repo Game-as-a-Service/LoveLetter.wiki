@@ -9,4 +9,5 @@
 `$ npx create-react-app typescript-react-sandbox --template typescript`
 
 `$ cd typescript-react-sandbox`
-比起原本的 react project 多了一個`tsconfig.json`檔，以及`.js`檔變成`.tsx`檔
+
+比起原本的 react project 多了一個`tsconfig.json`檔，以及`.js`檔變成`.tsx`檔，除此之外沒有太大的區別
