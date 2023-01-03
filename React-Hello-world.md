@@ -21,7 +21,8 @@
 ## Fetch
 fetch 是在 javascript 中內建的函式，用來發送 http request，fetch 會 return 一個 promise object
 
-`//App.tsx
+```//App.tsx
+//in App.tsx
 import React, { useEffect } from 'react';
 import './App.css';
 
@@ -41,4 +42,7 @@ function App() {
 
 }
 
-export default App;`
+export default App;
+```
+
+useEffect 是 React 中的其中一種 hook，裡面的 function（第一個參數）會在第二個參數被修改時呼叫
