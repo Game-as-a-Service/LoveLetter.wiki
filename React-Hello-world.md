@@ -7,4 +7,5 @@
 透過 React 提供的 create-react-app 即可以快速的建立可以使用 TypeScript 的 React 專案，只需要在一般建立 React 專案的指令最後加上 --template typescript 即可。
 
 `$ npx create-react-app typescript-react-sandbox --template typescript`
+
 `$ cd typescript-react-sandbox`
