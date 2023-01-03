@@ -29,7 +29,7 @@ import './App.css';
 function App() {
   useEffect(() => {
     fetch('https://jsonplaceholder.typicode.com/todos')
-      .then(response => response.json())
+      .then(response => response.json()) //將 response 的 body 轉為很像 json 的 object
       .then(res => {
         console.log(res);
       })
@@ -45,4 +45,5 @@ function App() {
 export default App;
 ```
 
-useEffect 是 React 中的其中一種 hook，裡面的 function（第一個參數）會在第二個參數被修改時呼叫
+useEffect 是 React 中的其中一種 hook，裡面的 function（第一個參數）會在第二個參數被修改時呼叫，或是 component 被 render 時（這裡指得是 App component）
+因爲 `fetch function` 和 `.json()` 都會回傳 promise，使用 then 來承接 promise 成功時的情況，catch 承接 promise 失敗時的情況
